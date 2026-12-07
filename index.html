@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Put Down the Flags — a book by David Adam</title>
+<meta name="description" content="Put Down the Flags, a new book by David Adam. Coming soon.">
+<meta property="og:title" content="Put Down the Flags">
+<meta property="og:description" content="A new book by David Adam. Coming soon.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://putdowntheflags.com/">
+<meta name="theme-color" content="#14130f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#14130f; --paper:#f3efe6; --accent:#c8412b; --muted:#8a8578; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body {
+    background:var(--ink); color:var(--paper);
+    font-family:Inter, system-ui, sans-serif;
+    display:flex; flex-direction:column; min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+  }
+  main {
+    flex:1; display:flex; flex-direction:column; justify-content:center;
+    padding:clamp(2rem, 6vw, 6rem); max-width:1100px; width:100%; margin:0 auto;
+  }
+  .eyebrow {
+    font-size:.78rem; letter-spacing:.22em; text-transform:uppercase; color:var(--muted);
+    display:flex; align-items:center; gap:.8rem; margin-bottom:2rem;
+  }
+  .eyebrow::before { content:""; width:2.5rem; height:1px; background:var(--accent); }
+  h1 {
+    font-family:Fraunces, Georgia, serif; font-weight:300;
+    font-size:clamp(3.2rem, 11vw, 9rem); line-height:.92; letter-spacing:-.02em;
+  }
+  h1 em { font-style:normal; font-weight:600; color:var(--accent); }
+  .by {
+    margin-top:2.2rem; font-family:Fraunces, Georgia, serif;
+    font-size:clamp(1.2rem, 2.4vw, 1.6rem); font-weight:300; color:var(--paper);
+  }
+  .status {
+    margin-top:3.5rem; display:inline-flex; align-items:center; gap:.7rem;
+    font-size:.95rem; color:var(--muted);
+  }
+  .dot { width:.55rem; height:.55rem; border-radius:50%; background:var(--accent);
+    animation:pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.3} }
+  @media (prefers-reduced-motion: reduce) { .dot { animation:none; } }
+  footer {
+    padding:1.5rem clamp(2rem, 6vw, 6rem); font-size:.8rem; color:var(--muted);
+    max-width:1100px; width:100%; margin:0 auto;
+    border-top:1px solid rgba(243,239,230,.08);
+  }
+</style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">A new book</p>
+    <h1>Put Down<br>the <em>Flags</em></h1>
+    <p class="by">by David Adam</p>
+    <p class="status"><span class="dot" aria-hidden="true"></span>Coming soon</p>
+  </main>
+  <footer>&copy; <span id="y">2026</span> David Adam &middot; putdowntheflags.com</footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

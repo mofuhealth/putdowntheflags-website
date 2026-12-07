@@ -1,2 +1,3 @@
-# putdowntheflags-website
-Website for Put Down the Flags (putdowntheflags.com)
+# Put Down the Flags
+
+Website for putdowntheflags.com, served by GitHub Pages from the `main` branch.
