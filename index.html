@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Put Down the Flags — a book by David Alan</title>
-<meta name="description" content="Put Down the Flags, a new book by David Alan. One network. One planet. No more tribes.">
+<meta name="description" content="Put Down the Flags by David Alan: a thought-provoking look at power, identity and who really benefits from a world divided by flags. One planet. One chance. Look up.">
 <meta property="og:title" content="Put Down the Flags — David Alan">
 <meta property="og:description" content="One network. One planet. No more tribes.">
 <meta property="og:type" content="book">
@@ -68,6 +68,57 @@
     .cover { order:-1; max-width:300px; }
     .cover img { transform:none; }
   }
+  html { scroll-behavior:smooth; }
+  main { min-height:calc(100vh - 80px); }
+  .scroll {
+    display:inline-flex; gap:.5rem; margin-top:2.6rem; color:var(--muted);
+    text-decoration:none; font-size:.85rem; letter-spacing:.12em; text-transform:uppercase;
+    border-bottom:1px solid rgba(243,239,230,.2); padding-bottom:.3rem;
+  }
+  .scroll:hover { color:var(--paper); border-color:var(--accent); }
+  section { max-width:1200px; margin:0 auto; padding:0 clamp(2rem, 6vw, 5rem); }
+  .hook {
+    padding-top:clamp(5rem, 12vw, 9rem); padding-bottom:clamp(3rem, 6vw, 5rem);
+    border-top:1px solid rgba(243,239,230,.08); text-align:center;
+  }
+  .kicker { font-size:.8rem; font-weight:600; letter-spacing:.24em; text-transform:uppercase; color:var(--accent); }
+  .hook h2 {
+    margin-top:1.2rem; font-family:Fraunces, Georgia, serif; font-weight:300;
+    font-size:clamp(2.2rem, 6vw, 4.8rem); line-height:1.02; letter-spacing:-.015em;
+  }
+  .story { max-width:760px; padding-bottom:clamp(4rem, 8vw, 6rem); }
+  .story p { font-size:clamp(1.02rem, 1.4vw, 1.15rem); line-height:1.75; color:rgba(243,239,230,.82); margin-top:1.5rem; }
+  .story .lead { font-family:Fraunces, Georgia, serif; font-size:clamp(1.35rem, 2.4vw, 1.75rem); line-height:1.45; color:var(--paper); font-weight:300; margin-top:0; }
+  .story .question { color:var(--sun); font-family:Fraunces, Georgia, serif; font-size:clamp(1.15rem, 2vw, 1.4rem); line-height:1.5; }
+  .story .pull {
+    margin-top:2.5rem; padding-left:1.4rem; border-left:2px solid var(--accent);
+    font-family:Fraunces, Georgia, serif; font-size:clamp(1.25rem, 2.2vw, 1.6rem); line-height:1.45; color:var(--paper);
+  }
+  .pillars {
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:1.5rem;
+    padding-bottom:clamp(4rem, 8vw, 6rem);
+  }
+  .pillars article {
+    padding:2rem 1.8rem; border:1px solid rgba(243,239,230,.1); border-radius:6px;
+    background:linear-gradient(180deg, rgba(243,239,230,.035), transparent);
+  }
+  .num { font-family:Fraunces, Georgia, serif; font-size:2.2rem; font-weight:600; color:var(--accent); }
+  .pillars h3 { margin-top:.8rem; font-size:1rem; font-weight:600; letter-spacing:.06em; text-transform:uppercase; line-height:1.4; }
+  .pillars p { margin-top:.9rem; font-size:.98rem; line-height:1.65; color:rgba(243,239,230,.72); }
+  @media (max-width: 900px) { .pillars { grid-template-columns:1fr; } }
+  .closing { max-width:760px; padding-bottom:clamp(4rem, 8vw, 6rem); }
+  .closing p { font-size:clamp(1.05rem, 1.5vw, 1.2rem); line-height:1.75; color:rgba(243,239,230,.85); }
+  .closing .call { margin-top:1.5rem; font-size:.85rem; font-weight:600; letter-spacing:.2em; text-transform:uppercase; color:var(--sun); }
+  .finale {
+    text-align:center; padding-top:clamp(4rem, 8vw, 6rem); padding-bottom:clamp(5rem, 10vw, 8rem);
+    background:radial-gradient(ellipse 50% 60% at 50% 70%, rgba(242,165,65,.18), transparent 70%);
+    max-width:none;
+  }
+  .finale p {
+    font-family:Fraunces, Georgia, serif; font-weight:300; line-height:1.05;
+    font-size:clamp(2.4rem, 7vw, 5.5rem); letter-spacing:-.015em;
+  }
+  .finale .up { font-weight:600; color:var(--accent); }
   footer {
     padding:1.5rem clamp(2rem, 6vw, 5rem); font-size:.8rem; color:var(--muted);
     max-width:1200px; width:100%; margin:0 auto;
@@ -90,11 +141,53 @@
       <h1>Put Down<br>the <em>Flags</em></h1>
       <p class="tagline">One network. One planet. No more tribes.</p>
       <p class="by">by David Alan</p>
+      <a class="scroll" href="#about">About the book <span aria-hidden="true">&darr;</span></a>
     </div>
     <figure class="cover">
       <img src="cover.jpg?v=2" width="1104" height="1679" alt="Cover of Put Down the Flags by David Alan: five young people sit on a hilltop at sunset looking over a city, with worn national flags lying on the ground in front of them.">
     </figure>
   </main>
+
+  <section class="hook" id="about">
+    <p class="kicker">Beyond borders. Beyond divisions.</p>
+    <h2>A brighter future is possible.</h2>
+  </section>
+
+  <section class="story">
+    <p class="lead">For centuries, flags have been used to inspire pride, demand loyalty and create division. They have drawn borders, justified wars and told ordinary people who to trust, who to fear and who to hate.</p>
+    <p class="question">But who really benefits from these divisions? And why do so many of the same conflicts continue, generation after generation?</p>
+    <p>In <em>Put Down the Flags</em>, David Alan looks beyond the symbols to examine the real interests behind political division. He reveals how governments, powerful individuals and global systems use national identity to maintain influence, protect their interests and keep ordinary people on different sides.</p>
+    <p class="pull">This is not a book about left or right, east or west. It is about the human cost of a world divided by flags.</p>
+  </section>
+
+  <section class="pillars" aria-label="What the book explores">
+    <article>
+      <span class="num">01</span>
+      <h3>A clearer understanding of who benefits</h3>
+      <p>Looking past the symbols to the political and economic interests that keep people divided.</p>
+    </article>
+    <article>
+      <span class="num">02</span>
+      <h3>A focus on the human cost</h3>
+      <p>From the people living in conflict zones to the economic consequences felt around the world, the book explores who pays the price, and why those in power are often not the ones who suffer.</p>
+    </article>
+    <article>
+      <span class="num">03</span>
+      <h3>A message for the next generation</h3>
+      <p>The next generation is inheriting a world of unresolved conflicts, historical grievances and political divisions they did not create. What kind of world are we leaving to them? And do we have the courage to give them something better?</p>
+    </article>
+  </section>
+
+  <section class="closing">
+    <p><em>Put Down the Flags</em> is a thought-provoking and timely look at power, identity and what it means to share one planet. It challenges us to question the loyalties we inherit and to imagine a different future: one where people are valued for who they are, not the flag under which they were born.</p>
+    <p class="call">A call to think beyond the flags.</p>
+  </section>
+
+  <section class="finale">
+    <p>One planet.</p>
+    <p>One chance.</p>
+    <p class="up">Look up.</p>
+  </section>
   <footer>
     <span>&copy; <span id="y">2026</span> David Alan &middot; putdowntheflags.com</span>
     <a class="contact" href="mailto:david@ormais.com?subject=Put%20Down%20the%20Flags">
